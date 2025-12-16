@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "barpie"
+version = "0.1.0"
+description = "Quick bar charts with inset pies to show composition."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT License" }
+authors = [{ name = "BarPie Contributors" }]
+dependencies = [
+  "matplotlib>=3.5",
+  "numpy>=1.21",
+]
+
+[project.urls]
+Homepage = "https://example.com/barpie"
+Repository = "https://example.com/barpie/repo"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
