@@ -4,25 +4,21 @@ BarPie is a tiny helper for making bar charts with right-aligned pies that show 
 
 I got this idea from a couple LinkedIn posts from Morgan Depenbusch and Bill Yost. After making my own simple plot, I realized it was a lot more code for a single visualization than I was accustomed to, so I made this little helper package to do it more simply. Maybe I missed something, and something like this already exists. If so, feel free to let me know!
 
+![Horizontal bar + pie example](examples/horizontal_output.png)
+
 ## Installation
-
-```bash
-pip install -e .
-```
-
-
-### From PyPI (recommended)
-```bash
-pip install barpie
-```
-
-### From GitHub (latest development version)
+### From GitHub
 
 ```bash
 pip install git+https://github.com/Josiah-DeValois/barpie.git
 ```
 
+```bash
+pip install -e .
+```
+
 ## Quick start (horizontal, pies to the right)
+
 
 ```python
 from barpie import barpie
